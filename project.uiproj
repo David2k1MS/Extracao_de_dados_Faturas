@@ -1,0 +1,6 @@
+{
+  "Name": "Extração_de_dados_de_Faturas",
+  "ProjectType": "Process",
+  "Description": "Processo em Branco",
+  "MainFile": "Main.xaml"
+}
